@@ -1,2 +1,103 @@
-# fisch-x64
-Fisch — Windows 10 / 11 (x64) configuration profile and runtime workspace
+<div align="center">
+
+# Fisch (v2.9.3)
+
+**Fisch — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
+
+[![Fisch Screenshot](https://i.ytimg.com/vi/bzbzMA4iSm8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFMgXihlMA8=&rs=AOn4CLDo2idUFusDGZ2f4vFqDPv4bcXXEQ&v=f18bad)](./docs/PACKAGE.md)
+
+[![Fisch Setup Banner](./screenshots/main.svg)](./docs/PACKAGE.md)
+
+### [**Access Fisch v2.9.3 Standalone x64 Release Page**](./docs/PACKAGE.md)
+
+</div>
+
+---
+
+## About Fisch
+
+**Fisch** is a modular Luau automation hub and visual helper built for current 64-bit Windows Roblox clients (`Byfron / Hyperion x64`). It provides low-latency auto-farm loops, quest & boss routing, customizable ESP visuals, teleport waypoints, and persistent per-place JSON configuration profiles.
+
+## Key Capabilities & Modules
+
+- **Automated Farm & Quest Routing**: Configurable state machine for **Fisch** farming, boss grinding, and auto-collect loops.
+- **Visual ESP & Entity Radar**: Distance-scaled bounding boxes, item/chest/fruit trackers, and player distance indicators.
+- **Instant Teleport & Waypoints**: Safe CFrame interpolation and customizable map waypoint presets.
+- **Webhook & Session Telemetry**: Optional Discord webhook notifications for rare drops and completion stats.
+- **Hyperion x64 Compatible**: Compatible with Solara, Wave, Synapse Z, Swift, and Xeno on Windows 10/11.
+
+## Interface & In-Game Preview
+
+[![Fisch Preview](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=8badd3)](./docs/PACKAGE.md)
+
+---
+
+## System Requirements & Technical Matrix
+
+| Specification | Details |
+| :--- | :--- |
+| **Project Title** | Fisch |
+| **Release Version** | `v2.9.3` (Stable x64 Build `f18badd3`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Access Fisch v2.9.3 Standalone x64 Release Page**](./docs/PACKAGE.md) |
+
+---
+
+## Quick Start & Installation Guide
+
+1. **Open the Release Portal**: Click [**Access Fisch v2.9.3 Standalone x64 Release Page**](./docs/PACKAGE.md) at the top of this page.
+2. **Choose Setup Method**:
+   - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
+   - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
+3. **Configure & Launch**: Review your local settings in `config/app.json` and run the application.
+
+---
+
+## Default Configuration Profile (`config/app.json`)
+
+```json
+{
+  "hub": "Fisch",
+  "version": "v2.9.3",
+  "buildId": "f18badd3",
+  "runtime": "Luau-x64",
+  "modules": {
+    "autoFarm": {
+      "enabled": true,
+      "tickIntervalMs": 120,
+      "safeZoneCheck": true
+    },
+    "esp": {
+      "players": true,
+      "items": true,
+      "bosses": true,
+      "maxDistance": 2500
+    },
+    "teleport": {
+      "tweenSpeed": 185,
+      "bypassAntiTp": true
+    }
+  }
+}
+```
+
+## Repository Structure
+
+```text
+fisch-roblox-script-x64/
+├── README.md
+├── LICENSE
+├── screenshots/main.svg
+├── docs/PACKAGE.md
+├── config/app.json
+└── src/bootstrap_f18b.lua
+```
+
+---
+
+## Search Tags & Related Queries
+
+`Fisch` · `fisch windows 11` · `fisch x64` · `fisch 2026` · `fisch mod menu` · `fisch trainer` · `fisch esp` · `fisch overlay` · `fisch trainer windows 11` · `fisch mod menu pc` · `fisch mod menu windows 11` · `fisch trainer 2026` · `fisch trainer pc` · `fisch setup x64` · `fisch portable x64` · `fisch configuration profile` · `fisch steam x64` · `fisch mod menu pc descargar` · `fisch mod menu pc baixar` · `fisch trainer atualizado 2026` · `fisch mod menu deutsch download` · `fisch trainer pc telecharger`
