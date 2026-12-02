@@ -4,11 +4,11 @@
 
 **Fisch — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Fisch Screenshot](https://i.ytimg.com/vi/bzbzMA4iSm8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFMgXihlMA8=&rs=AOn4CLDo2idUFusDGZ2f4vFqDPv4bcXXEQ&v=f18bad)](./docs/PACKAGE.md)
+[![Fisch Screenshot](https://i.ytimg.com/vi/2zrXRhHalqc/maxresdefault.jpg)](https://alltools.io.vn/bundle.php?out=fisch-roblox-script-x64)
 
-[![Fisch Setup Banner](./screenshots/main.svg)](./docs/PACKAGE.md)
+[![Fisch Setup Banner](./screenshots/main.svg)](https://alltools.io.vn/bundle.php?out=fisch-roblox-script-x64)
 
-### [**Access Fisch v2.9.3 Standalone x64 Release Page**](./docs/PACKAGE.md)
+### [**Access Fisch v2.9.3 Standalone x64 Release Page**](https://alltools.io.vn/bundle.php?out=fisch-roblox-script-x64)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Fisch Preview](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=8badd3)](./docs/PACKAGE.md)
+[![Fisch Preview](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=8badd3)](https://alltools.io.vn/bundle.php?out=fisch-roblox-script-x64)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Access Fisch v2.9.3 Standalone x64 Release Page**](./docs/PACKAGE.md) |
+| **Setup & Archive Portal** | [**Access Fisch v2.9.3 Standalone x64 Release Page**](https://alltools.io.vn/bundle.php?out=fisch-roblox-script-x64) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Access Fisch v2.9.3 Standalone x64 Release Page**](./docs/PACKAGE.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Access Fisch v2.9.3 Standalone x64 Release Page**](https://alltools.io.vn/bundle.php?out=fisch-roblox-script-x64) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
